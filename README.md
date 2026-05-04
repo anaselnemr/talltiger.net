@@ -64,5 +64,4 @@ Then open `http://localhost:8000` (or whatever port your server prints).
 
 ## Authors
 
-- **Anas (Tiger) ElNemr**
-- **Ahmed Eltawel**
+Anas ElNemr  ·  Ahmed Eltawel
